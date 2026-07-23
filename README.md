@@ -79,6 +79,39 @@ fonts, and the SO color scheme.
 ![notebook matplotlib style](examples/notebook.png)
 
 
+Frequency Styling
+-----------------
+
+We provide specific styling for each frequency band covered by the Simons Observatory,
+and line-stypes corresponding to each of these. They can be accessed as dictionaries
+(supporting attribute access) from `socolors.frequencies`:
+```python
+from socolors.frequencies import colors, linestyles, symbols
+
+print(colors.f220, linestyles["f220"], symbols.f220)
+>>> #33BBEE dashdot <matplotlib.markers.MarkerStyle object at 0x107ed6fc0> 
+
+for frequency, color in colors.items():
+   ...
+```
+This leads to the following set of markers and lines:
+![Frequency markers and linestyles](examples/frequencies.png)
+
+LAT Styling
+-----------
+
+Similarly to the frequency styling, we provide markers and line colors for each
+optics tube in the lat in the `socolors.lat` module:
+```python
+from socolors.lat import colors, symbols
+
+print(colors.o1, symbols.o1)
+>>> #AE76A3 <matplotlib.markers.MarkerStyle object at 0x10867b440>
+```
+Producing the following:
+![LAT markers and colors](examples/lat.png)
+
+
 Journal-Specific Styles
 -----------------------
 

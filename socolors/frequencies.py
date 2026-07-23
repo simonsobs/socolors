@@ -2,7 +2,7 @@
 Per-frequency band styles.
 """
 
-from socolors.core import FrozenDictWithAttrs
+from socolors.core import FrozenDictWithAttrs, make_tri_thicker, make_x_thicker
 
 colors = FrozenDictWithAttrs(
     {
@@ -17,8 +17,8 @@ colors = FrozenDictWithAttrs(
 
 linestyles = FrozenDictWithAttrs(
     {
-        "f030": (0, (3, 5, 1, 5, 1, 5)), # "dashdotdotted",
-        "f040": (0, (3, 1, 1, 1, 1, 1)), # "densley dashdotted",
+        "f030": (0, (3, 5, 1, 5, 1, 5)),  # "dashdotdotted",
+        "f040": (0, (3, 1, 1, 1, 1, 1)),  # "densley dashdotted",
         "f090": "solid",
         "f150": "dashed",
         "f220": "dashdot",
@@ -26,7 +26,31 @@ linestyles = FrozenDictWithAttrs(
     }
 )
 
+symbols = FrozenDictWithAttrs(
+    {
+        "f030": make_x_thicker(thickness=0.25, rotation=0.0),
+        "f040": make_x_thicker(thickness=0.25, rotation=45.0),
+        "f090": "o",
+        "f150": "s",
+        "f220": make_tri_thicker(thickness=0.25, rotation=0.0),
+        "f280": make_tri_thicker(thickness=0.25, rotation=180.0),
+    }
+)
+
+symbols_plotly_names = FrozenDictWithAttrs(
+    {
+        "f030": "x",
+        "f040": "plus",
+        "f090": "circle",
+        "f150": "square",
+        "f220": "triangle-up",
+        "f280": "triangle-down",
+    }
+)
+
 if __name__ == "__main__":
+    import sys
+
     import matplotlib.pyplot as plt
     import numpy as np
 
@@ -37,7 +61,7 @@ if __name__ == "__main__":
             i,
             0,
             color=color,
-            marker="o",
+            marker=symbols[band],
             s=200,
             label=f"{band} ({color})",
         )
@@ -65,4 +89,8 @@ if __name__ == "__main__":
     ax[1].set_title("Example sine waves with frequency band colors")
 
     plt.tight_layout()
-    plt.show()
+
+    if sys.argv[1:]:
+        plt.savefig(f"{sys.argv[1]}")
+    else:
+        plt.show()

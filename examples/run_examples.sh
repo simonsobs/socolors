@@ -1,0 +1,10 @@
+#!/bin/bash
+
+python3 example.py
+
+for x in apj jcap mnras notebook sobase; do
+  python3 example.py $x; 
+done
+
+python3 ../socolors/frequencies.py frequencies.png
+python3 ../socolors/lat.py lat.png
