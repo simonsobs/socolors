@@ -10,7 +10,7 @@ try:
 except IndexError:
     filename = "default.png"
 
-for x in range(5):
+for x in range(6):
     plt.plot(range(10), [10 ** (i + x) for i in range(10)], label=f"$i={x}$")
 
 plt.xlabel("$x$-value")

@@ -1,7 +1,7 @@
 # Matplotlib style for scientific plotting
 
 # Set color cycle: blue, green, yellow, red, violet, gray
-axes.prop_cycle : cycler('color', ['0077BB', '33BBEE', '009988', 'F26522', 'CC3311', 'EE3377', 'BBBBBB'])
+axes.prop_cycle : cycler('color', ['F26522', '0077BB', '009988', 'CC3311', 'FF4488', '33BBEE', 'BBBBBB'])
 
 # Set default figure size
 figure.figsize : 6.9, 5.0
