@@ -14,9 +14,12 @@ colors = FrozenDictWithAttrs(
 
 symbols = FrozenDictWithAttrs(
     {
-        "satp1": "s",
+        "satp1": "o",
         "satp2": "d",
-        "satp3": "o",
+        "satp3": "^",
+        # "satp4": "s",
+        # "satp5": "p",
+        # "satp6": "h",
     }
 )
 
