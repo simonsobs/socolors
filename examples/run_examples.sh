@@ -8,3 +8,4 @@ done
 
 python3 ../socolors/frequencies.py frequencies.png
 python3 ../socolors/lat.py lat.png
+python3 ../socolors/sat.py sat.png

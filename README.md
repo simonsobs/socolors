@@ -112,6 +112,20 @@ Producing the following:
 ![LAT markers and colors](examples/lat.png)
 
 
+SAT Styling
+-----------
+
+In the same way as we have colors and markers for the separate LAT OTs, we have
+the same for the SAT Optics Tubes. We also provide line styles.
+```python
+from socolors.sat import colors, symbols, linestyles
+
+print(colors.satp1, symbols.satp1)
+>>> #33BBEE s
+```
+Producing the following:
+![SAT markers and colors](examples/sat.png)
+
 Journal-Specific Styles
 -----------------------
 

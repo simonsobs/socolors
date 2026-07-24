@@ -17,7 +17,7 @@ colors = FrozenDictWithAttrs(
 
 linestyles = FrozenDictWithAttrs(
     {
-        "f030": (0, (3, 5, 1, 5, 1, 5)),  # "dashdotdotted",
+        "f030": (5, (10, 3)),  # "long dash with offset",
         "f040": (0, (3, 1, 1, 1, 1, 1)),  # "densley dashdotted",
         "f090": "solid",
         "f150": "dashed",
