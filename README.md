@@ -78,6 +78,12 @@ fonts, and the SO color scheme.
 
 ![notebook matplotlib style](examples/notebook.png)
 
+### talk
+
+`talk` is a useful style for slides; it should roughly fit half of a 16:9 window.
+
+![talk matplotlib style](examples/talk.png)
+
 
 Frequency Styling
 -----------------

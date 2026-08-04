@@ -2,7 +2,7 @@
 
 python3 example.py
 
-for x in apj jcap mnras notebook sobase; do
+for x in talk apj jcap mnras notebook sobase; do
   python3 example.py $x; 
 done
 
