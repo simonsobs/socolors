@@ -2,14 +2,14 @@
 Plot up all the color maps that we have available.
 """
 
-import socolors
-
-from colorspacious import cspace_converter
-
+import matplotlib as mpl
 import matplotlib.pyplot as plt
 import numpy as np
+from colorspacious import cspace_converter
 
-import matplotlib as mpl
+import socolors
+
+print(socolors)  # To avoid removal as a package
 
 cmaps = {}
 
@@ -70,7 +70,6 @@ x = np.linspace(0.0, 1.0, 100)
 
 # Do plot
 for cmap_category, cmap_list in cmaps.items():
-
     # Do subplots so that colormaps have enough space.
     # Default is 6 colormaps per subplot.
     dsub = _DSUBS.get(cmap_category, 6)
@@ -82,11 +81,9 @@ for cmap_category, cmap_list in cmaps.items():
     )
 
     for i, ax in enumerate(axs.flat):
-
         locs = []  # locations for text labels
 
         for j, cmap in enumerate(cmap_list[i * dsub : (i + 1) * dsub]):
-
             # Get RGB values for colormap and convert the colormap in
             # CAM02-UCS colorspace.  lab[0, :, 0] is the lightness.
             rgb = mpl.colormaps[cmap](x)[np.newaxis, :, :3]
