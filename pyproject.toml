@@ -7,7 +7,7 @@ socolors = ["styles/*.mplstyle", "styles/journals/*.mplstyle"]
 
 [project]
 name = "socolors"
-version = "0.0.7"
+version = "0.0.8"
 requires-python = ">=3.9"
 dependencies = [
     "matplotlib"

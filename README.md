@@ -167,3 +167,22 @@ is the widths, which are slightly wider at 3.5 in for `apj` and 7.3 in for `apj-
 ![apj matplotlib style](examples/apj.png)
 
 
+Color Maps
+----------
+
+We also bundle some useful color maps with `socolors`. These are usable as standard
+in matplotlib once `socolors` has been imported, e.g.:
+
+```python
+import matplotlib.pyplot as plt
+import socolors
+
+plt.imshow(..., cmap="petroff")
+```
+
+The bundled color maps are the following:
+![Color map visualization](examples/maps.png)
+
+Note that we strongly prefer the `petroff` color map (this was previously used for
+CLASS) over `planck` because of its increased uniformity:
+![Color map uniformity](examples/uniformity.png)

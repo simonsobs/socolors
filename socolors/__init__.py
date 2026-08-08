@@ -5,6 +5,7 @@ import os  # pathlib.Path.walk not available in Python <3.12
 import matplotlib.pyplot as plt
 
 import socolors
+import socolors.cm as cm
 
 from .styles_discovery import read_styles_in_folders
 
@@ -29,3 +30,5 @@ update_nested_dict(plt.style.library, stylesheets)
 # Update `plt.style.available`, copy-paste from:
 # https://github.com/matplotlib/matplotlib/blob/a170539a421623bb2967a45a24bb7926e2feb542/lib/matplotlib/style/core.py#L266  # noqa: E501
 available[:] = sorted(plt.style.library.keys())
+
+__all__ = ["cm", "stylesheets"]
