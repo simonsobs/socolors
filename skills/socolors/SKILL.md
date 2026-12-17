@@ -1,6 +1,7 @@
 ---
-name: so-colors
+name: socolors
 description: Provides information on how to use the `socolors` library to render plots that are consistent within the collaboration
+license: MIT
 ---
 
 `socolors` is a library providing matplotlib stylesheets and colors for use within the Simons Observatory collaboration to simplify data sharing and interpretability.
