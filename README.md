@@ -4,7 +4,7 @@ SOColors
 Installing
 ----------
 
-This is a python package, and can be installed using `pip install socolors`.
+This is a python package, and can be installed using `pip install socolors`. We provide an agent skill that can be installed using various agentic tools (e.g. `gh skill install simonsobs/socolors`) called `socolors`.
 
 About
 -----
